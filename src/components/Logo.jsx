@@ -7,11 +7,11 @@ export default function Logo({ variant = 'full', height = 'h-10', className = ''
   
   if (variant === 'full') {
     return (
-      <div className={`inline-flex items-center justify-center bg-white/95 dark:bg-white/90 p-1.5 px-3 rounded-xl border border-white/20 shadow-sm ${className}`}>
+      <div className={`inline-flex items-center justify-center bg-white/95 dark:bg-white/90 p-2.5 px-4 rounded-2xl border border-white/20 shadow-sm transition-all duration-300 hover:shadow-md ${className}`}>
         <img 
           src={logoFull} 
           alt="PennyWise" 
-          className={`${height} w-auto object-contain transition-transform duration-300 hover:scale-[1.02]`}
+          className={`${height} w-auto object-contain transition-transform duration-300 hover:scale-[1.05]`}
           style={{ display: 'block' }}
         />
       </div>

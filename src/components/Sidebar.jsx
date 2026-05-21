@@ -26,10 +26,10 @@ const Sidebar = () => {
     <div className="w-[240px] bg-pw-surface border-r border-pw-border flex flex-col h-full shrink-0 transition-colors duration-300">
       {/* Header */}
       <div className="p-6 flex flex-col items-start gap-3">
-        <Logo variant="full" height="h-11" />
+        <Logo variant="full" height="h-16" />
         <div className="space-y-0.5 mt-1 pl-1">
-          <p className="text-[9px] font-bold text-pw-text-muted tracking-widest uppercase">
-            System OS V3.0
+          <p className="text-[9px] font-bold text-pw-text-muted tracking-widest uppercase text-pw-primary">
+            STUDENT OS V4.0
           </p>
         </div>
       </div>

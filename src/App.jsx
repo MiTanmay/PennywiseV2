@@ -168,7 +168,7 @@ const Sidebar = () => {
     <div className="w-56 bg-white border-r border-gray-100 flex flex-col h-full shrink-0" style={{ boxShadow: "1px 0 4px rgba(0,0,0,0.04)" }}>
       <div className="p-5 border-b border-gray-100">
         <div className="flex flex-col items-start gap-3 mb-1">
-          <Logo variant="full" height="h-11" />
+          <Logo variant="full" height="h-16" />
           <p className="text-[9px] font-bold text-gray-400 uppercase tracking-wider pl-1">Student OS v4.0</p>
         </div>
         {beginnerMode && (
